@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=CMD for Linux
+Comment=Open a CMD-compatible command prompt
+Exec=cmd --gui
+TryExec=cmd
+Icon=utilities-terminal
+Terminal=false
+Categories=System;TerminalEmulator;

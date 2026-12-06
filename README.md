@@ -1,5 +1,4 @@
-# CMD4Linux
-**修复了Linux无法使用CMD的重大Bug
+# CMD for Linux
 
 CMD for Linux 是面向 Linux 和 WSL 的 CMD 兼容命令解释器。它提供交互式命令行和桌面窗口，支持常用 CMD 内置命令、UTF-8 批处理脚本，以及从 CMD 会话运行 Linux 程序。
 
